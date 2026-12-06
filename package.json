@@ -21,7 +21,7 @@
     "@vercel/analytics": "^2.0.1",
     "animejs": "^4.5.0",
     "eslint": "^10.16.0",
-    "eslint-plugin-jsx-a11y-x": "^0.2.0",
+    "eslint-plugin-jsx-a11y-x": "^0.2.1",
     "eslint-plugin-react-hooks": "^7.1.1",
     "framer-motion": "^14.14.0",
     "geist": "^1.9.2",
